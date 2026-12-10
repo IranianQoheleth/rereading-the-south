@@ -2,242 +2,311 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="إعادة قراءة الجنوب: منصة بحثية حول إنهاء الاستعمار والتنمية والاقتصاد السياسي وفكر الجنوب العالمي.">
-  <title>إعادة قراءة الجنوب | منصة بحثية</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    :root {
-      --navy: #172b42;
-      --gold: #b69a65;
-      --paper: #f8f7f3;
-      --white: #fff;
-      --ink: #263442;
-      --muted: #687785;
-      --line: #e5e3dc;
-    }
+<meta name="description" content="إعادة قراءة الجنوب، منصة بحثية مستقلة أسسها أمين روحي، تتناول نظريات ما بعد الاستعمار وإنهاء الاستعمار وتاريخ الفكر الإيراني وفكر العالم الثالث والحداثة المحلية والنظريات السوسيولوجية.">
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+<meta name="author" content="Amin Rouhi">
+<meta name="robots" content="index, follow">
 
-    body {
-      background: var(--paper);
-      color: var(--ink);
-      font-family: Tahoma, Arial, sans-serif;
-      line-height: 2;
-    }
+<link rel="canonical" href="https://iranianqoheleth.github.io/rereading-the-south/ar/">
+<link rel="alternate" hreflang="en" href="https://iranianqoheleth.github.io/rereading-the-south/">
+<link rel="alternate" hreflang="fa" href="https://iranianqoheleth.github.io/rereading-the-south/fa/">
+<link rel="alternate" hreflang="ar" href="https://iranianqoheleth.github.io/rereading-the-south/ar/">
+<link rel="alternate" hreflang="x-default" href="https://iranianqoheleth.github.io/rereading-the-south/">
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+<title>إعادة قراءة الجنوب | منصة بحثية</title>
 
-    .container {
-      width: min(1100px, 90%);
-      margin: auto;
-    }
+<style>
+:root {
+  --navy: #172b42;
+  --blue: #315675;
+  --gold: #b69a65;
+  --paper: #f8f7f3;
+  --white: #ffffff;
+  --ink: #263442;
+  --muted: #687785;
+  --line: #e5e3dc;
+}
 
-    header {
-      background: white;
-      border-bottom: 1px solid var(--line);
-    }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-    .topbar {
-      min-height: 85px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-    }
+html {
+  scroll-behavior: smooth;
+}
 
-    .brand {
-      color: var(--navy);
-      font-size: 23px;
-      font-weight: bold;
-    }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Tahoma, Arial, sans-serif;
+  line-height: 2;
+}
 
-    .brand span {
-      display: block;
-      font-family: Arial, sans-serif;
-      font-size: 11px;
-      color: var(--muted);
-      letter-spacing: 2px;
-      direction: ltr;
-    }
+a {
+  color: inherit;
+  text-decoration: none;
+}
 
-    nav {
-      display: flex;
-      gap: 24px;
-      font-size: 13px;
-    }
+.container {
+  width: min(1100px, 90%);
+  margin: auto;
+}
 
-    nav a:hover {
-      color: var(--gold);
-    }
+header {
+  background: var(--white);
+  border-bottom: 1px solid var(--line);
+}
 
-    .languages {
-      display: flex;
-      gap: 8px;
-      align-items: center;
-      font-size: 13px;
-    }
+.topbar {
+  min-height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
 
-    .languages a {
-      border: 1px solid var(--line);
-      padding: 4px 10px;
-      background: white;
-    }
+.brand {
+  color: var(--navy);
+  font-size: 23px;
+  font-weight: bold;
+}
 
-    .languages a:hover {
-      border-color: var(--gold);
-    }
+.brand span {
+  display: block;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 2px;
+  direction: ltr;
+  text-align: right;
+}
 
-    .hero {
-      background: var(--navy);
-      color: white;
-      padding: 100px 0 90px;
-    }
+nav {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  font-size: 13px;
+}
 
-    .eyebrow {
-      color: #d1b77e;
-      font-size: 12px;
-      margin-bottom: 22px;
-    }
+nav a {
+  white-space: nowrap;
+  transition: .2s;
+}
 
-    h1 {
-      font-size: clamp(38px, 6vw, 62px);
-      line-height: 1.5;
-      margin-bottom: 20px;
-    }
+nav a:hover {
+  color: var(--gold);
+}
 
-    .hero p {
-      max-width: 700px;
-      color: #d9e0e7;
-      font-size: 17px;
-      margin-bottom: 30px;
-    }
+.languages {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  direction: ltr;
+}
 
-    .hero-link {
-      display: inline-block;
-      border: 1px solid #d1b77e;
-      color: white;
-      padding: 8px 22px;
-      font-size: 13px;
-    }
+.language {
+  border: 1px solid var(--line);
+  padding: 6px 11px;
+  background: white;
+  color: var(--navy);
+}
 
-    .hero-link:hover {
-      background: var(--gold);
-      color: var(--navy);
-    }
+.language.active {
+  background: var(--navy);
+  color: white;
+  border-color: var(--navy);
+}
 
-    section {
-      padding: 70px 0;
-      border-bottom: 1px solid var(--line);
-    }
+.language:hover {
+  background: var(--gold);
+  color: white;
+}
 
-    .section-label {
-      color: var(--gold);
-      font-size: 12px;
-      margin-bottom: 12px;
-    }
+.hero {
+  background: var(--navy);
+  color: white;
+  padding: 100px 0 90px;
+}
 
-    h2 {
-      color: var(--navy);
-      font-size: 29px;
-      margin-bottom: 20px;
-    }
+.eyebrow {
+  color: #d1b77e;
+  font-size: 12px;
+  margin-bottom: 22px;
+}
 
-    .intro {
-      max-width: 780px;
-      color: var(--muted);
-      font-size: 16px;
-    }
+h1 {
+  font-size: clamp(38px, 6vw, 62px);
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
 
-    .topics {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-      margin-top: 35px;
-    }
+.hero p {
+  max-width: 700px;
+  color: #d9e0e7;
+  font-size: 17px;
+  margin-bottom: 30px;
+}
 
-    .topic {
-      background: white;
-      border: 1px solid var(--line);
-      padding: 25px;
-      min-height: 150px;
-      transition: .2s;
-    }
+.hero-link {
+  display: inline-block;
+  border: 1px solid #d1b77e;
+  color: white;
+  padding: 8px 22px;
+  font-size: 13px;
+}
 
-    .topic:hover {
-      border-color: var(--gold);
-      transform: translateY(-3px);
-    }
+.hero-link:hover {
+  background: var(--gold);
+  color: var(--navy);
+}
 
-    .topic h3 {
-      color: var(--navy);
-      font-size: 18px;
-      margin-bottom: 8px;
-    }
+section {
+  padding: 70px 0;
+  border-bottom: 1px solid var(--line);
+}
 
-    .topic p {
-      color: var(--muted);
-      font-size: 13px;
-    }
+.section-label {
+  color: var(--gold);
+  font-size: 12px;
+  margin-bottom: 12px;
+}
 
-    .about {
-      background: white;
-    }
+h2 {
+  color: var(--navy);
+  font-size: 29px;
+  margin-bottom: 20px;
+}
 
-    .about-content {
-      max-width: 800px;
-    }
+.intro {
+  max-width: 780px;
+  color: var(--muted);
+  font-size: 16px;
+}
 
-    .about-content p {
-      color: var(--muted);
-      margin-bottom: 15px;
-      font-size: 15px;
-    }
+.topics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 35px;
+}
 
-    footer {
-      background: var(--navy);
-      color: #cbd3dc;
-      padding: 27px 0;
-      font-size: 12px;
-    }
+.topic {
+  display: block;
+  background: white;
+  border: 1px solid var(--line);
+  padding: 25px;
+  min-height: 175px;
+  transition: .25s;
+}
 
-    .footer-content {
-      display: flex;
-      justify-content: space-between;
-      gap: 15px;
-      flex-wrap: wrap;
-    }
+.topic:hover {
+  border-color: var(--gold);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(23, 43, 66, .07);
+}
 
-    @media (max-width: 750px) {
-      .topbar {
-        padding: 18px 0;
-        flex-wrap: wrap;
-      }
+.topic h3 {
+  color: var(--navy);
+  font-size: 18px;
+  margin-bottom: 8px;
+}
 
-      nav {
-        order: 3;
-        width: 100%;
-        flex-wrap: wrap;
-        gap: 15px;
-      }
+.topic p {
+  color: var(--muted);
+  font-size: 13px;
+}
 
-      .topics {
-        grid-template-columns: 1fr;
-      }
+.topic-more {
+  display: inline-block;
+  margin-top: 13px;
+  color: var(--gold);
+  font-size: 12px;
+}
 
-      .hero {
-        padding: 65px 0;
-      }
-    }
-  </style>
+.about {
+  background: white;
+}
+
+.about-content {
+  max-width: 800px;
+}
+
+.about-content p {
+  color: var(--muted);
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+.contact {
+  background: var(--paper);
+}
+
+.contact-details {
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: 14px;
+  direction: ltr;
+  text-align: right;
+}
+
+.contact-details a {
+  color: var(--blue);
+  border-bottom: 1px solid var(--gold);
+}
+
+footer {
+  background: var(--navy);
+  color: #cbd3dc;
+  padding: 27px 0;
+  font-size: 12px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 900px) {
+  .topbar {
+    padding: 18px 0;
+    flex-wrap: wrap;
+  }
+
+  nav {
+    order: 3;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .topics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .topics {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 65px 0;
+  }
+
+  section {
+    padding: 55px 0;
+  }
+}
+</style>
 </head>
 
 <body>
@@ -245,22 +314,23 @@
 <header>
   <div class="container topbar">
 
-    <a href="#" class="brand">
+    <a href="./" class="brand">
       إعادة قراءة الجنوب
       <span>REREADING THE SOUTH</span>
     </a>
 
     <nav>
+      <a href="./">الرئيسية</a>
       <a href="#about">عن المشروع</a>
+      <a href="researcher/">عن الباحث</a>
       <a href="#research">المجالات البحثية</a>
-      <a href="#notes">المقالات والملاحظات</a>
-      <a href="#contact">اتصل بنا</a>
+      <a href="#contact">التواصل</a>
     </nav>
 
     <div class="languages">
-      <a href="../">EN</a>
-      <a href="../fa/">فا</a>
-      <a href="./">ع</a>
+      <a href="../" class="language">EN</a>
+      <a href="../fa/" class="language">FA</a>
+      <a href="./" class="language active">AR</a>
     </div>
 
   </div>
@@ -272,19 +342,19 @@
     <div class="container">
 
       <div class="eyebrow">
-        رؤى نقدية حول الجنوب العالمي
+        رؤى نقدية من الجنوب العالمي
       </div>
 
       <h1>إعادة قراءة الجنوب</h1>
 
       <p>
-        فضاء بحثي لاستكشاف قضايا إنهاء الاستعمار،
-        والتنمية، والاقتصاد السياسي، والتقاليد الفكرية
-        للجنوب العالمي.
+        فضاء بحثي مستقل يستكشف التجارب الفكرية والتاريخية
+        والسياسية للجنوب العالمي من خلال مقاربات نقدية
+        ومتعددة التخصصات.
       </p>
 
       <a href="#about" class="hero-link">
-        عن المشروع ←
+        استكشف المشروع ←
       </a>
 
     </div>
@@ -299,16 +369,15 @@
         <h2>التفكير خارج السرديات السائدة</h2>
 
         <p>
-          إعادة قراءة الجنوب منصة بحثية تهدف إلى
-          دراسة نقدية للتجارب التاريخية والسياسية
+          إعادة قراءة الجنوب منصة بحثية مستقلة مخصصة
+          للدراسة النقدية للتجارب التاريخية والسياسية
           والفكرية للجنوب العالمي.
         </p>
 
         <p>
-          يسعى هذا المشروع إلى جمع الأبحاث
-          والملاحظات الدراسية والتأملات النقدية
-          والمصادر الأكاديمية، وفتح المجال لإعادة
-          التفكير في مفاهيم التنمية والحداثة والسلطة.
+          يجمع المشروع بين الملاحظات البحثية والتأملات
+          النقدية والدراسات الأكاديمية والمراجع
+          والموارد العلمية ضمن ستة مجالات مترابطة.
         </p>
 
       </div>
@@ -323,62 +392,72 @@
       <h2>مجالات الدراسة</h2>
 
       <p class="intro">
-        دراسة الجنوب العالمي من خلال أسئلة تاريخية
-        وسياسية واقتصادية وفكرية.
+        يتناول المشروع الجنوب العالمي من خلال ستة
+        مجالات فكرية وتاريخية واجتماعية مترابطة.
+        اختر أحد المجالات للاطلاع على صفحته البحثية المستقلة.
       </p>
 
       <div class="topics">
 
-        <div class="topic">
+        <a class="topic" href="research/postcolonial-theories/">
+          <h3>النظريات ما بعد الاستعمارية</h3>
+          <p>
+            الخطاب الاستعماري والمعرفة والتمثيل
+            وبُنى السلطة.
+          </p>
+          <span class="topic-more">استكشف هذا المجال ←</span>
+        </a>
+
+        <a class="topic" href="research/decolonization/">
           <h3>إنهاء الاستعمار</h3>
-          <p>الإرث الاستعماري والمعرفة وعلاقات السلطة.</p>
-        </div>
+          <p>
+            الإرث الاستعماري وحركات التحرر
+            ومشروعات إنهاء الاستعمار.
+          </p>
+          <span class="topic-more">استكشف هذا المجال ←</span>
+        </a>
 
-        <div class="topic">
-          <h3>دراسات التنمية</h3>
-          <p>فكر التنمية والسياسات التنموية والبدائل.</p>
-        </div>
-
-        <div class="topic">
-          <h3>الاقتصاد السياسي</h3>
-          <p>الرأسمالية واللامساواة والبنى العالمية.</p>
-        </div>
-
-        <div class="topic">
+        <a class="topic" href="research/iranian-intellectual-history/">
           <h3>تاريخ الفكر الإيراني</h3>
-          <p>التقاليد الفكرية والفكر الإيراني المعاصر.</p>
-        </div>
+          <p>
+            التقاليد الفكرية والتحولات والنقاشات
+            في الفكر الإيراني الحديث.
+          </p>
+          <span class="topic-more">استكشف هذا المجال ←</span>
+        </a>
 
-        <div class="topic">
+        <a class="topic" href="research/third-world-thought/">
           <h3>فكر العالم الثالث</h3>
-          <p>التجارب السياسية والفكرية لبلدان الجنوب.</p>
-        </div>
+          <p>
+            الأفكار السياسية والحركات الفكرية
+            وتجارب بلدان العالم الثالث.
+          </p>
+          <span class="topic-more">استكشف هذا المجال ←</span>
+        </a>
 
-        <div class="topic">
-          <h3>الحداثة النقدية</h3>
-          <p>الحداثة والهوية والرؤى البديلة.</p>
-        </div>
+        <a class="topic" href="research/indigenous-modernity/">
+          <h3>الحداثة المحلية</h3>
+          <p>
+            مسارات بديلة للحداثة وتجارب الحداثة
+            المتجذرة في السياقات المحلية.
+          </p>
+          <span class="topic-more">استكشف هذا المجال ←</span>
+        </a>
+
+        <a class="topic" href="research/sociological-theories/">
+          <h3>النظريات السوسيولوجية</h3>
+          <p>
+            التقاليد السوسيولوجية والنقاشات النظرية
+            والمقاربات النقدية للمجتمع.
+          </p>
+          <span class="topic-more">استكشف هذا المجال ←</span>
+        </a>
 
       </div>
     </div>
   </section>
 
-  <section id="notes">
-    <div class="container">
-
-      <div class="section-label">المنشورات والملاحظات</div>
-
-      <h2>البحث والقراءة والتأمل</h2>
-
-      <p class="intro">
-        ستضم هذه المساحة المقالات البحثية والملاحظات
-        الدراسية والبيبليوغرافيات والمقالات النقدية.
-      </p>
-
-    </div>
-  </section>
-
-  <section id="contact">
+  <section id="contact" class="contact">
     <div class="container">
 
       <div class="section-label">التواصل</div>
@@ -386,8 +465,12 @@
       <h2>التواصل والتعاون البحثي</h2>
 
       <p class="intro">
-        للتبادل العلمي والتعاون البحثي وطرح الأسئلة.
+        للتبادل العلمي والتعاون البحثي والاستفسارات.
       </p>
+
+      <div class="contact-details">
+        <a href="mailto:aminrouhi82@gmail.com">aminrouhi82@gmail.com</a>
+      </div>
 
     </div>
   </section>
