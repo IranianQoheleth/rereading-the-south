@@ -4,9 +4,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="أمين روحي، باحث مهتم بدراسات ما بعد الاستعمار، وتاريخ الفكر الإيراني، وفكر العالم الثالث، ودراسات التنمية.">
+
+<meta name="description" content="أمين روحي، باحث وطالب ماجستير في العلوم الاجتماعية بجامعة طهران، مهتم بالنظريات ما بعد الاستعمارية وإنهاء الاستعمار وتاريخ الفكر الإيراني وفكر العالم الثالث والحداثة المحلية والنظريات السوسيولوجية.">
 <meta name="author" content="Amin Rouhi">
-<title>أمين روحي | باحث</title>
+<meta name="robots" content="index, follow">
+
+<title>أمين روحي | الباحث</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,222 +25,518 @@
   --muted:#687785;
   --line:#e5e3dc;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-body{
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+body {
   background:var(--paper);
   color:var(--ink);
   font-family:'Noto Naskh Arabic',serif;
   line-height:2;
 }
-a{color:inherit;text-decoration:none}
-.container{width:min(1080px,90%);margin:auto}
-header{background:white;border-bottom:1px solid var(--line)}
-.topbar{
-  min-height:82px;display:flex;align-items:center;
-  justify-content:space-between;gap:20px;flex-wrap:wrap
+
+a {
+  color:inherit;
+  text-decoration:none;
 }
-.brand{color:var(--navy);font-size:21px;font-weight:700;line-height:1.5}
-.brand span{
-  display:block;color:var(--muted);font-family:Georgia,serif;
-  font-size:10px;letter-spacing:2px;direction:ltr;text-align:right
+
+.container {
+  width:min(1080px,90%);
+  margin:auto;
 }
-nav{display:flex;align-items:center;gap:20px;font-size:13px}
-nav a:hover{color:var(--gold)}
-.languages{display:flex;gap:7px;direction:ltr}
-.languages a{
-  border:1px solid var(--line);padding:3px 10px;
-  font-size:12px;background:white;font-family:Arial,sans-serif
+
+header {
+  background:white;
+  border-bottom:1px solid var(--line);
 }
-.languages a.active{background:var(--navy);color:white;border-color:var(--navy)}
-.hero{background:var(--navy);color:white;padding:75px 0}
-.profile{
-  display:grid;grid-template-columns:310px 1fr;
-  gap:65px;align-items:center
+
+.topbar {
+  min-height:82px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  flex-wrap:wrap;
 }
-.portrait-wrap{padding:12px;border:1px solid rgba(182,154,101,.65)}
-.portrait{
-  display:block;width:100%;aspect-ratio:1/1;
-  object-fit:cover;filter:grayscale(100%)
+
+.brand {
+  color:var(--navy);
+  font-size:21px;
+  font-weight:700;
+  line-height:1.5;
 }
-.portrait-caption{
-  color:#d9e0e7;text-align:center;font-family:Georgia,serif;
-  font-size:11px;letter-spacing:2px;margin-top:12px;direction:ltr
+
+.brand span {
+  display:block;
+  color:var(--muted);
+  font-family:Georgia,serif;
+  font-size:10px;
+  letter-spacing:2px;
+  direction:ltr;
+  text-align:right;
 }
-.eyebrow{color:#d1b77e;font-size:13px;margin-bottom:14px}
-h1{font-size:clamp(35px,5vw,50px);line-height:1.5;margin-bottom:12px}
-.english-name{
-  color:#d1b77e;font-family:Georgia,serif;font-size:19px;
-  direction:ltr;text-align:right;margin-bottom:22px
+
+nav {
+  display:flex;
+  align-items:center;
+  gap:19px;
+  font-size:13px;
 }
-.degree{color:#e0e5ea;font-size:15px;margin-bottom:18px}
-.hero-intro{color:#d9e0e7;max-width:620px;font-size:15px}
-section{padding:65px 0;border-bottom:1px solid var(--line)}
-.section-label{color:var(--gold);font-size:12px;margin-bottom:8px}
-h2{color:var(--navy);font-size:27px;margin-bottom:20px}
-.bio{max-width:820px;color:var(--muted);font-size:16px}
-.education{background:white}
-.education-item{
-  border-right:3px solid var(--gold);padding:8px 20px;margin-top:20px
+
+nav a {
+  white-space:nowrap;
+  transition:.2s;
 }
-.education-item strong{display:block;color:var(--navy);font-size:17px}
-.education-item span{color:var(--muted);font-size:14px}
-.topics{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}
-.topic{
-  border:1px solid var(--line);background:white;
-  padding:9px 17px;font-size:13px;transition:.2s
+
+nav a:hover {
+  color:var(--gold);
 }
-.topic:hover{border-color:var(--gold);color:var(--navy)}
-.contact{background:white}
-.contact-intro{color:var(--muted);margin-bottom:25px;font-size:15px}
-.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.social{
-  display:block;background:var(--paper);border:1px solid var(--line);
-  padding:16px 20px;font-size:14px;transition:.2s;overflow-wrap:anywhere
+
+.languages {
+  display:flex;
+  gap:7px;
+  direction:ltr;
 }
-.social:hover{border-color:var(--gold);transform:translateY(-2px)}
-.social small{
-  display:block;color:var(--muted);font-size:12px;
-  direction:ltr;text-align:right;font-family:Arial,sans-serif
+
+.languages a {
+  border:1px solid var(--line);
+  padding:3px 10px;
+  font-size:12px;
+  background:white;
+  font-family:Arial,sans-serif;
 }
-footer{background:var(--navy);color:#cbd3dc;padding:25px 0;font-size:12px}
-.footer-content{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-@media(max-width:760px){
-  .topbar{padding:15px 0}
-  nav{order:3;width:100%;flex-wrap:wrap;gap:13px}
-  .profile{grid-template-columns:1fr;gap:35px}
-  .portrait-wrap{width:min(290px,85%);margin:auto}
-  .contact-grid{grid-template-columns:1fr}
-  .hero{padding:50px 0}
-  section{padding:48px 0}
+
+.languages a.active {
+  background:var(--navy);
+  color:white;
+  border-color:var(--navy);
+}
+
+.hero {
+  background:var(--navy);
+  color:white;
+  padding:75px 0;
+}
+
+.profile {
+  display:grid;
+  grid-template-columns:310px 1fr;
+  gap:65px;
+  align-items:center;
+}
+
+.portrait-wrap {
+  padding:12px;
+  border:1px solid rgba(182,154,101,.65);
+}
+
+.portrait {
+  display:block;
+  width:100%;
+  aspect-ratio:1/1;
+  object-fit:cover;
+  filter:grayscale(100%);
+}
+
+.portrait-caption {
+  color:#d9e0e7;
+  text-align:center;
+  font-family:Georgia,serif;
+  font-size:11px;
+  letter-spacing:2px;
+  margin-top:12px;
+  direction:ltr;
+}
+
+.eyebrow {
+  color:#d1b77e;
+  font-size:13px;
+  margin-bottom:14px;
+}
+
+h1 {
+  font-size:clamp(35px,5vw,50px);
+  line-height:1.5;
+  margin-bottom:12px;
+}
+
+.english-name {
+  color:#d1b77e;
+  font-family:Georgia,serif;
+  font-size:19px;
+  direction:ltr;
+  text-align:right;
+  margin-bottom:22px;
+}
+
+.degree {
+  color:#e0e5ea;
+  font-size:15px;
+  margin-bottom:18px;
+}
+
+.hero-intro {
+  color:#d9e0e7;
+  max-width:620px;
+  font-size:15px;
+}
+
+section {
+  padding:65px 0;
+  border-bottom:1px solid var(--line);
+}
+
+.section-label {
+  color:var(--gold);
+  font-size:12px;
+  margin-bottom:8px;
+}
+
+h2 {
+  color:var(--navy);
+  font-size:27px;
+  margin-bottom:20px;
+}
+
+.bio {
+  max-width:820px;
+  color:var(--muted);
+  font-size:16px;
+}
+
+.education {
+  background:white;
+}
+
+.education-item {
+  border-right:3px solid var(--gold);
+  padding:8px 20px;
+  margin-top:20px;
+}
+
+.education-item strong {
+  display:block;
+  color:var(--navy);
+  font-size:17px;
+}
+
+.education-item span {
+  color:var(--muted);
+  font-size:14px;
+}
+
+.topics {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+  margin-top:25px;
+}
+
+.topic {
+  display:block;
+  border:1px solid var(--line);
+  background:white;
+  padding:13px 18px;
+  font-size:14px;
+  transition:.2s;
+}
+
+.topic:hover {
+  border-color:var(--gold);
+  color:var(--navy);
+  transform:translateY(-2px);
+}
+
+.contact {
+  background:white;
+}
+
+.contact-intro {
+  color:var(--muted);
+  margin-bottom:25px;
+  font-size:15px;
+}
+
+.contact-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+}
+
+.social {
+  display:block;
+  background:var(--paper);
+  border:1px solid var(--line);
+  padding:16px 20px;
+  font-size:14px;
+  transition:.2s;
+  overflow-wrap:anywhere;
+}
+
+.social:hover {
+  border-color:var(--gold);
+  transform:translateY(-2px);
+}
+
+.social small {
+  display:block;
+  color:var(--muted);
+  font-size:12px;
+  direction:ltr;
+  text-align:right;
+  font-family:Arial,sans-serif;
+}
+
+footer {
+  background:var(--navy);
+  color:#cbd3dc;
+  padding:25px 0;
+  font-size:12px;
+}
+
+.footer-content {
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+@media(max-width:900px) {
+  .topbar {
+    padding:15px 0;
+  }
+
+  nav {
+    order:3;
+    width:100%;
+    flex-wrap:wrap;
+    gap:13px;
+  }
+
+  .profile {
+    grid-template-columns:260px 1fr;
+    gap:35px;
+  }
+}
+
+@media(max-width:650px) {
+  .profile {
+    grid-template-columns:1fr;
+    gap:35px;
+  }
+
+  .portrait-wrap {
+    width:min(290px,85%);
+    margin:auto;
+  }
+
+  .contact-grid,
+  .topics {
+    grid-template-columns:1fr;
+  }
+
+  .hero {
+    padding:50px 0;
+  }
+
+  section {
+    padding:48px 0;
+  }
 }
 </style>
 </head>
 
 <body>
+
 <header>
 <div class="container topbar">
-  <a href="../../" class="brand">
+
+  <a href="../" class="brand">
     إعادة قراءة الجنوب
     <span>REREADING THE SOUTH</span>
   </a>
+
   <nav>
-    <a href="../../">الرئيسية</a>
+    <a href="../">الرئيسية</a>
+    <a href="../#about">عن المشروع</a>
     <a href="#about">عن الباحث</a>
-    <a href="#interests">الاهتمامات البحثية</a>
+    <a href="../#research">المجالات البحثية</a>
     <a href="#contact">التواصل</a>
   </nav>
+
   <div class="languages">
     <a href="../../researcher/">EN</a>
     <a href="../../fa/researcher/">FA</a>
     <a href="./" class="active">AR</a>
   </div>
+
 </div>
 </header>
 
 <main>
+
 <div class="hero">
 <div class="container profile">
+
   <div class="portrait-wrap">
     <img class="portrait" src="../../amin-rouhi.webp" alt="صورة أمين روحي">
     <div class="portrait-caption">RESEARCHER PROFILE</div>
   </div>
+
   <div>
     <div class="eyebrow">باحث | العلوم الاجتماعية</div>
+
     <h1>أمين روحي</h1>
+
     <div class="english-name">Amin Rouhi</div>
-    <div class="degree">طالب ماجستير في العلوم الاجتماعية، جامعة طهران</div>
+
+    <div class="degree">
+      طالب ماجستير في العلوم الاجتماعية، جامعة طهران
+    </div>
+
     <p class="hero-intro">
       يهتم بدراسة التاريخ الفكري، وتجارب الاستعمار وإنهاء الاستعمار،
       والهوية الإيرانية، والتشكّلات التاريخية والسياسية للتنمية
       في إيران وبلدان الجنوب العالمي.
     </p>
   </div>
+
 </div>
 </div>
 
 <section id="about">
 <div class="container">
+
   <div class="section-label">عن الباحث</div>
+
   <h2>المسار الفكري والبحثي</h2>
+
   <p class="bio">
     أمين روحي طالب ماجستير في العلوم الاجتماعية بجامعة طهران،
     وحاصل على درجة البكالوريوس في الهندسة المدنية من جامعة
     خواجه نصير الدين الطوسي للتكنولوجيا. تتركز اهتماماته البحثية
-    حول دراسات ما بعد الاستعمار، والهوية الإيرانية، وتاريخ الفكر،
-    وفكر العالم الثالث، والمقاربات النقدية للتنمية والرأسمالية والحداثة.
+    حول النظريات ما بعد الاستعمارية، والهوية الإيرانية، وتاريخ
+    الفكر الإيراني، وفكر العالم الثالث، والمقاربات النقدية
+    للتنمية والرأسمالية والحداثة.
   </p>
+
 </div>
 </section>
 
 <section class="education">
 <div class="container">
+
   <div class="section-label">الخلفية الأكاديمية</div>
+
   <h2>التعليم</h2>
+
   <div class="education-item">
     <strong>ماجستير في العلوم الاجتماعية</strong>
     <span>جامعة طهران</span>
   </div>
+
   <div class="education-item">
     <strong>بكالوريوس في الهندسة المدنية</strong>
     <span>جامعة خواجه نصير الدين الطوسي للتكنولوجيا</span>
   </div>
+
 </div>
 </section>
 
 <section id="interests">
 <div class="container">
+
   <div class="section-label">الاهتمامات الفكرية والبحثية</div>
+
   <h2>المجالات البحثية</h2>
+
   <div class="topics">
-    <span class="topic">دراسات ما بعد الاستعمار</span>
-    <span class="topic">الدراسات الإيرانية</span>
-    <span class="topic">الهوية الإيرانية</span>
-    <span class="topic">تاريخ الفكر</span>
-    <span class="topic">المثقفون الإيرانيون</span>
-    <span class="topic">فكر العالم الثالث</span>
-    <span class="topic">دراسات التنمية</span>
-    <span class="topic">الاقتصاد السياسي</span>
-    <span class="topic">الماركسية</span>
-    <span class="topic">مناهضة الاستعمار</span>
+
+    <a class="topic" href="../research/postcolonial-theories/">
+      النظريات ما بعد الاستعمارية
+    </a>
+
+    <a class="topic" href="../research/decolonization/">
+      إنهاء الاستعمار
+    </a>
+
+    <a class="topic" href="../research/iranian-intellectual-history/">
+      تاريخ الفكر الإيراني
+    </a>
+
+    <a class="topic" href="../research/third-world-thought/">
+      فكر العالم الثالث
+    </a>
+
+    <a class="topic" href="../research/indigenous-modernity/">
+      الحداثة المحلية
+    </a>
+
+    <a class="topic" href="../research/sociological-theories/">
+      النظريات السوسيولوجية
+    </a>
+
   </div>
+
 </div>
 </section>
 
 <section id="contact" class="contact">
 <div class="container">
+
   <div class="section-label">التواصل والأنشطة الأكاديمية</div>
+
   <h2>لنبقَ على تواصل</h2>
+
   <p class="contact-intro">
     للمراسلات البحثية والكتابات والتواصل الأكاديمي:
   </p>
+
   <div class="contact-grid">
+
     <a class="social" href="mailto:amin.rouhi@ut.ac.ir">
       البريد الإلكتروني الجامعي
       <small>amin.rouhi@ut.ac.ir</small>
     </a>
+
     <a class="social" href="mailto:aminrouhi82@gmail.com">
       البريد الإلكتروني الشخصي
       <small>aminrouhi82@gmail.com</small>
     </a>
+
     <a class="social" href="https://tehran.academia.edu/AminRouhi" target="_blank" rel="noopener">
       Academia.edu
       <small>الملف الأكاديمي</small>
     </a>
+
     <a class="social" href="https://substack.com/@aminrouhi" target="_blank" rel="noopener">
       Substack
       <small>المقالات والملاحظات</small>
     </a>
+
     <a class="social" href="https://virgool.ir/@AminRouhi" target="_blank" rel="noopener">
       Virgool
       <small>الكتابات باللغة الفارسية</small>
     </a>
+
     <a class="social" href="https://www.goodreads.com/user/show/206253140-amin-rouhi" target="_blank" rel="noopener">
       Goodreads
       <small>الكتب والاهتمامات القرائية</small>
     </a>
+
   </div>
+
 </div>
 </section>
+
 </main>
 
 <footer>
@@ -246,5 +545,6 @@ footer{background:var(--navy);color:#cbd3dc;padding:25px 0;font-size:12px}
   <span>Rereading the South — Research Hub</span>
 </div>
 </footer>
+
 </body>
 </html>
