@@ -1,0 +1,452 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Amin Rouhi — Researcher interested in postcolonial studies, Iranian intellectual history, Third World thought, and critical approaches to development.">
+  <meta name="author" content="Amin Rouhi">
+  <title>Amin Rouhi | Researcher</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #172b42;
+      --blue: #315675;
+      --gold: #b69a65;
+      --paper: #f8f7f3;
+      --white: #fff;
+      --ink: #263442;
+      --muted: #687785;
+      --line: #e5e3dc;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'Source Sans 3', Arial, sans-serif;
+      line-height: 1.8;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1080px, 90%);
+      margin: auto;
+    }
+
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      color: var(--navy);
+      font-family: 'Libre Baskerville', Georgia, serif;
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.5;
+    }
+
+    .brand span {
+      display: block;
+      color: var(--muted);
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 10px;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 14px;
+    }
+
+    nav a:hover, .social a:hover { color: var(--gold); }
+
+    .languages {
+      display: flex;
+      gap: 7px;
+    }
+
+    .languages a {
+      border: 1px solid var(--line);
+      padding: 3px 10px;
+      font-size: 12px;
+      background: white;
+    }
+
+    .languages a.active {
+      background: var(--navy);
+      color: white;
+      border-color: var(--navy);
+    }
+
+    .hero {
+      background: var(--navy);
+      color: white;
+      padding: 75px 0;
+    }
+
+    .profile {
+      display: grid;
+      grid-template-columns: 310px 1fr;
+      gap: 65px;
+      align-items: center;
+    }
+
+    .portrait-wrap {
+      padding: 12px;
+      border: 1px solid rgba(182,154,101,.65);
+    }
+
+    .portrait {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      filter: grayscale(100%);
+    }
+
+    .portrait-caption {
+      color: #d9e0e7;
+      text-align: center;
+      font-family: 'Libre Baskerville', Georgia, serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      margin-top: 12px;
+    }
+
+    .eyebrow {
+      color: #d1b77e;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-family: 'Libre Baskerville', Georgia, serif;
+      font-size: clamp(34px, 5vw, 49px);
+      line-height: 1.4;
+      margin-bottom: 14px;
+    }
+
+    .degree {
+      color: #e0e5ea;
+      font-size: 16px;
+      margin-bottom: 22px;
+    }
+
+    .hero-intro {
+      color: #d9e0e7;
+      max-width: 620px;
+      font-size: 16px;
+    }
+
+    section {
+      padding: 65px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-label {
+      color: var(--gold);
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      color: var(--navy);
+      font-family: 'Libre Baskerville', Georgia, serif;
+      font-size: 26px;
+      margin-bottom: 22px;
+    }
+
+    .bio {
+      max-width: 820px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .education {
+      background: white;
+    }
+
+    .education-item {
+      border-left: 3px solid var(--gold);
+      padding: 8px 20px;
+      margin-top: 20px;
+    }
+
+    .education-item strong {
+      display: block;
+      color: var(--navy);
+      font-size: 17px;
+    }
+
+    .education-item span {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .topics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 25px;
+    }
+
+    .topic {
+      border: 1px solid var(--line);
+      background: white;
+      padding: 9px 17px;
+      font-size: 13px;
+      transition: .2s;
+    }
+
+    .topic:hover {
+      border-color: var(--gold);
+      color: var(--navy);
+    }
+
+    .contact {
+      background: white;
+    }
+
+    .contact-intro {
+      color: var(--muted);
+      margin-bottom: 25px;
+      font-size: 15px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .social {
+      display: block;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 16px 20px;
+      font-size: 14px;
+      transition: .2s;
+      overflow-wrap: anywhere;
+    }
+
+    .social:hover {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    .social small {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    footer {
+      background: var(--navy);
+      color: #cbd3dc;
+      padding: 25px 0;
+      font-size: 12px;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 760px) {
+      .topbar { padding: 15px 0; }
+      nav { order: 3; width: 100%; flex-wrap: wrap; gap: 13px; }
+      .profile { grid-template-columns: 1fr; gap: 35px; }
+      .portrait-wrap { width: min(290px, 85%); margin: auto; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .hero { padding: 50px 0; }
+      section { padding: 48px 0; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container topbar">
+    <a href="../" class="brand">
+      Rereading the South
+      <span>RESEARCH HUB</span>
+    </a>
+
+    <nav>
+      <a href="../">Home</a>
+      <a href="#about">About</a>
+      <a href="#interests">Research Interests</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="languages">
+      <a href="./" class="active">EN</a>
+      <a href="../fa/researcher/">FA</a>
+      <a href="../ar/researcher/">AR</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <div class="hero">
+    <div class="container profile">
+
+      <div class="portrait-wrap">
+        <img class="portrait"
+             src="../amin-rouhi.webp"
+             alt="Portrait of Amin Rouhi">
+        <div class="portrait-caption">RESEARCHER PROFILE</div>
+      </div>
+
+      <div>
+        <div class="eyebrow">Researcher | Social Sciences</div>
+        <h1>Amin Rouhi</h1>
+
+        <div class="degree">
+          M.A. student in Social Sciences at the University of Tehran
+        </div>
+
+        <p class="hero-intro">
+          Interested in critical approaches to intellectual history,
+          colonialism and decolonization, Iranian identity, and the
+          historical and political formations of development in Iran
+          and the Global South.
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-label">About the Researcher</div>
+      <h2>Intellectual and Research Profile</h2>
+
+      <p class="bio">
+        Amin Rouhi is an M.A. student in Social Sciences at the
+        University of Tehran and holds a B.Eng. in Civil Engineering
+        from K. N. Toosi University of Technology. His research
+        interests focus on postcolonial studies, Iranian identity,
+        intellectual history, Third World thought, and critical
+        approaches to development, capitalism, and modernity.
+      </p>
+    </div>
+  </section>
+
+  <section class="education">
+    <div class="container">
+      <div class="section-label">Academic Background</div>
+      <h2>Education</h2>
+
+      <div class="education-item">
+        <strong>M.A. in Social Sciences</strong>
+        <span>University of Tehran</span>
+      </div>
+
+      <div class="education-item">
+        <strong>B.Eng. in Civil Engineering</strong>
+        <span>K. N. Toosi University of Technology</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="interests">
+    <div class="container">
+      <div class="section-label">Intellectual and Research Interests</div>
+      <h2>Research Interests</h2>
+
+      <div class="topics">
+        <span class="topic">Postcolonialism</span>
+        <span class="topic">Iranian Studies</span>
+        <span class="topic">Iranian Identity</span>
+        <span class="topic">Intellectual History</span>
+        <span class="topic">Iranian Intellectuals</span>
+        <span class="topic">Third World Thought</span>
+        <span class="topic">Development Studies</span>
+        <span class="topic">Political Economy</span>
+        <span class="topic">Marxism</span>
+        <span class="topic">Anti-Colonialism</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-label">Contact and Academic Activities</div>
+      <h2>Get in Touch</h2>
+
+      <p class="contact-intro">
+        For research inquiries, writing, and academic correspondence:
+      </p>
+
+      <div class="contact-grid">
+        <a class="social" href="mailto:amin.rouhi@ut.ac.ir">
+          University Email
+          <small>amin.rouhi@ut.ac.ir</small>
+        </a>
+
+        <a class="social" href="mailto:aminrouhi82@gmail.com">
+          Personal Email
+          <small>aminrouhi82@gmail.com</small>
+        </a>
+
+        <a class="social" href="https://tehran.academia.edu/AminRouhi" target="_blank" rel="noopener">
+          Academia.edu
+          <small>Academic profile</small>
+        </a>
+
+        <a class="social" href="https://substack.com/@aminrouhi" target="_blank" rel="noopener">
+          Substack
+          <small>Essays and notes</small>
+        </a>
+
+        <a class="social" href="https://virgool.ir/@AminRouhi" target="_blank" rel="noopener">
+          Virgool
+          <small>Persian-language writing</small>
+        </a>
+
+        <a class="social" href="https://www.goodreads.com/user/show/206253140-amin-rouhi" target="_blank" rel="noopener">
+          Goodreads
+          <small>Books and reading interests</small>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-content">
+    <span>Amin Rouhi</span>
+    <span>Rereading the South — Research Hub</span>
+  </div>
+</footer>
+
+</body>
+</html>
