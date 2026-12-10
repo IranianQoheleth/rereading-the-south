@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="description" content="Rereading the South, founded by Amin Rouhi, is an independent research hub on decolonization, development, political economy, Iranian intellectual history, and the Global South.">
+<meta name="description" content="Rereading the South, founded by Amin Rouhi, is an independent research hub exploring postcolonial theories, decolonization, Iranian intellectual history, Third World thought, indigenous modernity, and sociological theories.">
 
 <meta name="author" content="Amin Rouhi">
 <meta name="robots" content="index, follow">
@@ -34,6 +34,10 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
@@ -201,16 +205,18 @@ h2 {
 }
 
 .topic {
+  display: block;
   background: white;
   border: 1px solid var(--line);
   padding: 27px;
-  min-height: 155px;
-  transition: .2s;
+  min-height: 165px;
+  transition: .25s;
 }
 
 .topic:hover {
   border-color: var(--gold);
-  transform: translateY(-3px);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(23, 43, 66, .07);
 }
 
 .topic h3 {
@@ -222,6 +228,15 @@ h2 {
 .topic p {
   color: var(--muted);
   font-size: 14px;
+}
+
+.topic-more {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--gold);
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: .5px;
 }
 
 .about {
@@ -242,6 +257,17 @@ h2 {
   background: var(--paper);
 }
 
+.contact a {
+  color: var(--blue);
+  border-bottom: 1px solid var(--gold);
+}
+
+.contact-details {
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
 footer {
   background: var(--navy);
   color: #cbd3dc;
@@ -257,7 +283,7 @@ footer {
   flex-wrap: wrap;
 }
 
-@media (max-width: 750px) {
+@media (max-width: 900px) {
   .topbar {
     padding: 18px 0;
     flex-wrap: wrap;
@@ -270,6 +296,12 @@ footer {
     gap: 15px;
   }
 
+  .topics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
   .topics {
     grid-template-columns: 1fr;
   }
@@ -296,10 +328,10 @@ footer {
     </a>
 
     <nav>
-      <a href="#about">About</a>
+      <a href="./">Home</a>
+      <a href="#about">About the Project</a>
       <a href="researcher/">About the Researcher</a>
-      <a href="#research">Research</a>
-      <a href="#notes">Notes</a>
+      <a href="#research">Research Areas</a>
       <a href="#contact">Contact</a>
     </nav>
 
@@ -324,9 +356,9 @@ footer {
       <h1>Rereading the South</h1>
 
       <p>
-        An independent research space exploring decolonization,
-        development, political economy, and the intellectual
-        traditions of the Global South.
+        An independent research space exploring the intellectual,
+        historical, and political experiences of the Global South
+        through critical and interdisciplinary perspectives.
       </p>
 
       <a href="#about" class="hero-link">
@@ -340,19 +372,20 @@ footer {
     <div class="container">
       <div class="about-content">
 
-        <div class="section-label">About the project</div>
+        <div class="section-label">About the Project</div>
 
         <h2>Thinking beyond established narratives</h2>
 
         <p>
-          Rereading the South is a research-oriented platform
+          Rereading the South is an independent research platform
           dedicated to critical engagement with the historical,
           political, and intellectual experiences of the Global South.
         </p>
 
         <p>
-          The project seeks to bring together research,
-          reading notes, critical reflections, and academic resources.
+          The project brings together research notes, critical
+          reflections, academic papers, bibliographies, and resources
+          across six interconnected fields of inquiry.
         </p>
 
       </div>
@@ -362,77 +395,92 @@ footer {
   <section id="research">
     <div class="container">
 
-      <div class="section-label">Research areas</div>
+      <div class="section-label">Research Areas</div>
 
-      <h2>Fields of inquiry</h2>
+      <h2>Fields of Inquiry</h2>
 
       <p class="intro">
-        The project approaches the Global South through
-        interconnected historical, political, and intellectual questions.
+        The project approaches the Global South through six
+        interconnected historical, intellectual, and sociological
+        fields. Select a field to explore its dedicated research page.
       </p>
 
       <div class="topics">
 
-        <div class="topic">
+        <a class="topic" href="research/postcolonial-theories/">
+          <h3>Postcolonial Theories</h3>
+          <p>
+            Colonial discourse, knowledge, representation,
+            and structures of power.
+          </p>
+          <span class="topic-more">Explore this field →</span>
+        </a>
+
+        <a class="topic" href="research/decolonization/">
           <h3>Decolonization</h3>
-          <p>Colonial legacies, knowledge, and power.</p>
-        </div>
+          <p>
+            Colonial legacies, liberation movements,
+            and intellectual projects of decolonization.
+          </p>
+          <span class="topic-more">Explore this field →</span>
+        </a>
 
-        <div class="topic">
-          <h3>Development</h3>
-          <p>Development thought, policies, and alternatives.</p>
-        </div>
-
-        <div class="topic">
-          <h3>Political Economy</h3>
-          <p>Capitalism, inequality, and global structures.</p>
-        </div>
-
-        <div class="topic">
+        <a class="topic" href="research/iranian-intellectual-history/">
           <h3>Iranian Intellectual History</h3>
-          <p>Intellectual traditions and modern Iranian thought.</p>
-        </div>
+          <p>
+            Intellectual traditions, transformations,
+            and debates in modern Iranian thought.
+          </p>
+          <span class="topic-more">Explore this field →</span>
+        </a>
 
-        <div class="topic">
-          <h3>Global South</h3>
-          <p>Third World thought and political experiences.</p>
-        </div>
+        <a class="topic" href="research/third-world-thought/">
+          <h3>Third World Thought</h3>
+          <p>
+            Political ideas, intellectual movements,
+            and experiences of the Third World.
+          </p>
+          <span class="topic-more">Explore this field →</span>
+        </a>
 
-        <div class="topic">
-          <h3>Critical Modernity</h3>
-          <p>Modernity, identity, and alternative perspectives.</p>
-        </div>
+        <a class="topic" href="research/indigenous-modernity/">
+          <h3>Indigenous Modernity</h3>
+          <p>
+            Alternative paths to modernity and
+            locally grounded experiences of modern life.
+          </p>
+          <span class="topic-more">Explore this field →</span>
+        </a>
+
+        <a class="topic" href="research/sociological-theories/">
+          <h3>Sociological Theories</h3>
+          <p>
+            Sociological traditions, theoretical debates,
+            and critical approaches to society.
+          </p>
+          <span class="topic-more">Explore this field →</span>
+        </a>
 
       </div>
-    </div>
-  </section>
-
-  <section id="notes">
-    <div class="container">
-
-      <div class="section-label">Publications & notes</div>
-
-      <h2>Research, reading, and reflection</h2>
-
-      <p class="intro">
-        Research papers, reading notes, bibliographies,
-        and critical essays will be collected here.
-      </p>
-
     </div>
   </section>
 
   <section id="contact" class="contact">
     <div class="container">
 
-      <div class="section-label">Get in touch</div>
+      <div class="section-label">Get in Touch</div>
 
-      <h2>Contact & collaboration</h2>
+      <h2>Contact & Collaboration</h2>
 
       <p class="intro">
         For academic exchange, research collaboration,
         and inquiries.
       </p>
+
+      <div class="contact-details">
+        Email:
+        <a href="mailto:aminrouhi82@gmail.com">aminrouhi82@gmail.com</a>
+      </div>
 
     </div>
   </section>
