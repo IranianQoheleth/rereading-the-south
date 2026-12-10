@@ -1,0 +1,405 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="إعادة قراءة الجنوب: منصة بحثية حول إنهاء الاستعمار والتنمية والاقتصاد السياسي وفكر الجنوب العالمي.">
+  <title>إعادة قراءة الجنوب | منصة بحثية</title>
+
+  <style>
+    :root {
+      --navy: #172b42;
+      --gold: #b69a65;
+      --paper: #f8f7f3;
+      --white: #fff;
+      --ink: #263442;
+      --muted: #687785;
+      --line: #e5e3dc;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Tahoma, Arial, sans-serif;
+      line-height: 2;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      background: white;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar {
+      min-height: 85px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      color: var(--navy);
+      font-size: 23px;
+      font-weight: bold;
+    }
+
+    .brand span {
+      display: block;
+      font-family: Arial, sans-serif;
+      font-size: 11px;
+      color: var(--muted);
+      letter-spacing: 2px;
+      direction: ltr;
+    }
+
+    nav {
+      display: flex;
+      gap: 24px;
+      font-size: 13px;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .languages {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      font-size: 13px;
+    }
+
+    .languages a {
+      border: 1px solid var(--line);
+      padding: 4px 10px;
+      background: white;
+    }
+
+    .languages a:hover {
+      border-color: var(--gold);
+    }
+
+    .hero {
+      background: var(--navy);
+      color: white;
+      padding: 100px 0 90px;
+    }
+
+    .eyebrow {
+      color: #d1b77e;
+      font-size: 12px;
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 6vw, 62px);
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      color: #d9e0e7;
+      font-size: 17px;
+      margin-bottom: 30px;
+    }
+
+    .hero-link {
+      display: inline-block;
+      border: 1px solid #d1b77e;
+      color: white;
+      padding: 8px 22px;
+      font-size: 13px;
+    }
+
+    .hero-link:hover {
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    section {
+      padding: 70px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-label {
+      color: var(--gold);
+      font-size: 12px;
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      color: var(--navy);
+      font-size: 29px;
+      margin-bottom: 20px;
+    }
+
+    .intro {
+      max-width: 780px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .topics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 35px;
+    }
+
+    .topic {
+      background: white;
+      border: 1px solid var(--line);
+      padding: 25px;
+      min-height: 150px;
+      transition: .2s;
+    }
+
+    .topic:hover {
+      border-color: var(--gold);
+      transform: translateY(-3px);
+    }
+
+    .topic h3 {
+      color: var(--navy);
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .topic p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .about {
+      background: white;
+    }
+
+    .about-content {
+      max-width: 800px;
+    }
+
+    .about-content p {
+      color: var(--muted);
+      margin-bottom: 15px;
+      font-size: 15px;
+    }
+
+    footer {
+      background: var(--navy);
+      color: #cbd3dc;
+      padding: 27px 0;
+      font-size: 12px;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 750px) {
+      .topbar {
+        padding: 18px 0;
+        flex-wrap: wrap;
+      }
+
+      nav {
+        order: 3;
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 15px;
+      }
+
+      .topics {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 65px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container topbar">
+
+    <a href="#" class="brand">
+      إعادة قراءة الجنوب
+      <span>REREADING THE SOUTH</span>
+    </a>
+
+    <nav>
+      <a href="#about">عن المشروع</a>
+      <a href="#research">المجالات البحثية</a>
+      <a href="#notes">المقالات والملاحظات</a>
+      <a href="#contact">اتصل بنا</a>
+    </nav>
+
+    <div class="languages">
+      <a href="../">EN</a>
+      <a href="../fa/">فا</a>
+      <a href="./">ع</a>
+    </div>
+
+  </div>
+</header>
+
+<main>
+
+  <div class="hero">
+    <div class="container">
+
+      <div class="eyebrow">
+        رؤى نقدية حول الجنوب العالمي
+      </div>
+
+      <h1>إعادة قراءة الجنوب</h1>
+
+      <p>
+        فضاء بحثي لاستكشاف قضايا إنهاء الاستعمار،
+        والتنمية، والاقتصاد السياسي، والتقاليد الفكرية
+        للجنوب العالمي.
+      </p>
+
+      <a href="#about" class="hero-link">
+        عن المشروع ←
+      </a>
+
+    </div>
+  </div>
+
+  <section id="about" class="about">
+    <div class="container">
+      <div class="about-content">
+
+        <div class="section-label">عن المشروع</div>
+
+        <h2>التفكير خارج السرديات السائدة</h2>
+
+        <p>
+          إعادة قراءة الجنوب منصة بحثية تهدف إلى
+          دراسة نقدية للتجارب التاريخية والسياسية
+          والفكرية للجنوب العالمي.
+        </p>
+
+        <p>
+          يسعى هذا المشروع إلى جمع الأبحاث
+          والملاحظات الدراسية والتأملات النقدية
+          والمصادر الأكاديمية، وفتح المجال لإعادة
+          التفكير في مفاهيم التنمية والحداثة والسلطة.
+        </p>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="research">
+    <div class="container">
+
+      <div class="section-label">المجالات البحثية</div>
+
+      <h2>مجالات الدراسة</h2>
+
+      <p class="intro">
+        دراسة الجنوب العالمي من خلال أسئلة تاريخية
+        وسياسية واقتصادية وفكرية.
+      </p>
+
+      <div class="topics">
+
+        <div class="topic">
+          <h3>إنهاء الاستعمار</h3>
+          <p>الإرث الاستعماري والمعرفة وعلاقات السلطة.</p>
+        </div>
+
+        <div class="topic">
+          <h3>دراسات التنمية</h3>
+          <p>فكر التنمية والسياسات التنموية والبدائل.</p>
+        </div>
+
+        <div class="topic">
+          <h3>الاقتصاد السياسي</h3>
+          <p>الرأسمالية واللامساواة والبنى العالمية.</p>
+        </div>
+
+        <div class="topic">
+          <h3>تاريخ الفكر الإيراني</h3>
+          <p>التقاليد الفكرية والفكر الإيراني المعاصر.</p>
+        </div>
+
+        <div class="topic">
+          <h3>فكر العالم الثالث</h3>
+          <p>التجارب السياسية والفكرية لبلدان الجنوب.</p>
+        </div>
+
+        <div class="topic">
+          <h3>الحداثة النقدية</h3>
+          <p>الحداثة والهوية والرؤى البديلة.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="container">
+
+      <div class="section-label">المنشورات والملاحظات</div>
+
+      <h2>البحث والقراءة والتأمل</h2>
+
+      <p class="intro">
+        ستضم هذه المساحة المقالات البحثية والملاحظات
+        الدراسية والبيبليوغرافيات والمقالات النقدية.
+      </p>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+
+      <div class="section-label">التواصل</div>
+
+      <h2>التواصل والتعاون البحثي</h2>
+
+      <p class="intro">
+        للتبادل العلمي والتعاون البحثي وطرح الأسئلة.
+      </p>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-content">
+    <span>© 2026 إعادة قراءة الجنوب</span>
+    <span>مشروع بحثي مستقل</span>
+  </div>
+</footer>
+
+</body>
+</html>
